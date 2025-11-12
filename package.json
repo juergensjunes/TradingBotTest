@@ -1,0 +1,21 @@
+{
+  "name": "tradingbot",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Monorepo for TradingBot platform",
+  "scripts": {
+    "lint": "turbo lint",
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "format": "prettier --write ."
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "devDependencies": {
+    "prettier": "^3.2.5",
+    "turbo": "^1.12.5",
+    "typescript": "^5.4.5"
+  }
+}
